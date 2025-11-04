@@ -1,0 +1,9 @@
+{
+  "editor.defaultFormatter": "ms-python.autopep8",
+  "editor.formatOnSave": true,
+  "notebook.defaultFormatter": "ms-python.autopep8",
+  "files.autoSave": "off",
+  "editor.formatOnPaste": true,
+  "editor.tabSize": 4,
+  "files.autoSaveWhenNoErrors": true
+}

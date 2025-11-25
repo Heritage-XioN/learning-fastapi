@@ -1,4 +1,3 @@
-from nt import environ
 from pydantic import BaseSettings
 
 
